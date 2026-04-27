@@ -1,0 +1,22 @@
+{
+  "name": "@leninkhaidem/pi-custom-themes",
+  "version": "0.1.0",
+  "description": "Custom themes for the pi coding assistant.",
+  "repository": "github:leninkhaidem/pi-custom-themes",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-theme",
+    "pi"
+  ],
+  "files": [
+    "themes",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "themes": [
+      "./themes"
+    ]
+  }
+}
