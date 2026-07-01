@@ -9,9 +9,12 @@ Custom themes for the [pi coding assistant](https://github.com/badlogic/pi-mono)
 - `dracula`
 - `gruvbox`
 - `high-contrast-dark`
+- `holodeck`
+- `nebula-drift`
 - `nord`
 - `soft-light`
 - `tokyo-night`
+- `xenomorph`
 
 ## Install
 
